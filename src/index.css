@@ -1,4 +1,4 @@
-:root { --accent: #15803d; font-family: system-ui, sans-serif; color: #1f2937; background: #f3f4f6; }
+:root { --accent: #c2410c; font-family: system-ui, sans-serif; color: #1f2937; background: #f3f4f6; }
 body { margin: 0; }
 main { max-width: 36rem; margin: 3rem auto; padding: 0 1rem; }
 h1 { color: var(--accent); }
