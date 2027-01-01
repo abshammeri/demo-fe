@@ -41,6 +41,7 @@ export default function App() {
               <dt>Version</dt><dd>{info.version}</dd>
               <dt>Commit</dt><dd>{info.commit}</dd>
               <dt>Database</dt><dd>{info.database}</dd>
+              {info.storage && <><dt>File storage</dt><dd>{info.storage}</dd></>}
               <dt>Notes saved</dt><dd>{info.notes}</dd>
             </>
           )}

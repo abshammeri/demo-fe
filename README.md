@@ -17,4 +17,4 @@ Build the `Dockerfile`, or use the image that GitHub Actions publishes for every
     npm run dev          # expects demo-be on http://localhost:8000, see public/config.js
 
 ## Versions to test with
-`v1.0.0` is blue and `v1.1.0` is green. `develop` is orange.
+`v1.0.0` is blue and `v1.1.0` is green. `v1.2.0` is purple and shows the backend's file storage. `develop` is orange.
